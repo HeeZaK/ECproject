@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">exo1</string>
+    <string name="Alarme">Alarm</string>
+    <string name="video">Video</string>
+    <string name="appel">Call</string>
+    <string name="esaip">ESAIP</string>
+    <string name="fermer">Close</string>
+    <string name="valider">Validate</string>
+    <string name="effacer">Clear</string>
+    <string name="loginOk">toto</string>
+    <string name="pwdOk">f627e2532c18641619339f2586b4d05face298d1be5fa9c8b4adbee8536eda944b165978f4063713cf2133a112c7ee3366e9d7e894d5c73e9559c6b4243a65f5</string>
+</resources>

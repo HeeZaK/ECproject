@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">exoPad</string>
+    <string name="son_un">son1</string>
+    <string name="son_deux">son2</string>
+    <string name="son_trois">son3</string>
+    <string name="son_quatre">son4</string>
+    <string name="son_cinq">son5</string>
+    <string name="son_six">son6</string>
+    <string name="son_sept">son7</string>
+    <string name="son_huit">son8</string>
+</resources>

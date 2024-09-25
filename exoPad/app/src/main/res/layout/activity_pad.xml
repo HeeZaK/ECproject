@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Pad">
+
+    <Button
+        android:id="@+id/Son4"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="20dp"
+        android:onClick="song"
+        android:text="@string/son_quatre"
+        android:tag="son_quatre"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son2" />
+
+    <Button
+        android:id="@+id/Son5"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="25dp"
+        android:onClick="song"
+        android:text="@string/son_cinq"
+        android:tag="son_cinq"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son3" />
+
+    <Button
+        android:id="@+id/Son7"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="25dp"
+        android:onClick="song"
+        android:text="@string/son_sept"
+        android:tag="son_sept"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son5" />
+
+    <Button
+        android:id="@+id/Son6"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="20dp"
+        android:onClick="song"
+        android:text="@string/son_six"
+        android:tag="son_six"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son4" />
+
+    <Button
+        android:id="@+id/Son8"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="20dp"
+        android:onClick="song"
+        android:text="@string/son_huit"
+        android:tag="son_huit"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son6" />
+
+    <Button
+        android:id="@+id/Son1"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:onClick="song"
+        android:text="@string/son_un"
+        android:tag="son_un"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/Son3"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="25dp"
+        android:onClick="song"
+        android:text="@string/son_trois"
+        android:tag="son_trois"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Son1" />
+
+    <Button
+        android:id="@+id/Son2"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:onClick="song"
+        android:text="@string/son_deux"
+        android:tag="son_deux"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
